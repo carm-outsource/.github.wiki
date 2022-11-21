@@ -1,4 +1,3 @@
-# Carm's outsourcing services
 
 本Wiki将包含 [卡姆](https://github.com/CarmJos) 所提供的外包服务中相关的 **服务事项申明** 与 **常见问题解答** 。
 
