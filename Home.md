@@ -5,6 +5,6 @@
 
 ## 目录
 
-## 提问
+## 疑问
 
 如本Wiki未能解答您的困惑，欢迎在本项目下 [Issues](https://github.com/carm-outsource/.github/issues) 提交相关议题，我将诚心为您解答。
